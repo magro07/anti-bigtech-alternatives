@@ -65,6 +65,10 @@ Ownership overview (GAFAM etc.) + suggestions for alternatives.
 - https://digitalcourage.de/digitale-selbstverteidigung/wer-gehoert-zu-wem  
 - (Also accessible here) https://digitalcourage.de/google-facebook-co
 
+### Altworthy
+Before switching, compare who owns each alternative and follow the dated sources for price and licensing.
+- [Compare alternatives to Gmail](https://altworthy.com/alternatives/gmail)
+
 ---
 
 ## Recommended workflow
